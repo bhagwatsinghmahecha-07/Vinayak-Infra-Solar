@@ -1,0 +1,16 @@
+{
+  "name": "vinayak-infra-solar-site",
+  "private": true,
+  "type": "module",
+  "description": "Static website for Vinayak Infra Solar (deployed on Netlify).",
+  "scripts": {
+    "dev": "python3 -m http.server 8080",
+    "build": "node scripts/stamp-sitemap.mjs && node scripts/build-js.mjs",
+    "test": "node --test",
+    "check": "node scripts/check.mjs",
+    "verify": "node scripts/build-js.mjs --check && node scripts/check.mjs && node --test"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

@@ -1,0 +1,46 @@
+[build]
+  publish = "."
+  command = "node scripts/build-js.mjs --inline-css"
+
+# Keep config files private (audit check 10.4)
+[[redirects]]
+  from = "/netlify.toml"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/firebase.json"
+  to = "/404.html"
+  status = 404
+  force = true
+
+# Security headers (audit check 10.1)
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Strict-Transport-Security = "max-age=31536000"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+    # Report-only for now: it logs problems in the browser console but blocks nothing.
+    Content-Security-Policy-Report-Only = "default-src 'self'; script-src 'self' 'sha256-cvlem2Rlcb+inScVb7910PMAU98gRDEfAIUVUKXOWd4=' https://www.google.com https://www.gstatic.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://images.unsplash.com https://*.google.com https://*.gstatic.com https://*.googleapis.com; frame-src https://www.google.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; form-action 'self'; base-uri 'self'; frame-ancestors 'none'"
+
+# Caching. The CSS/JS bundles carry a content hash in their URL (?v=...), written by
+# `npm run build`, and fonts never change under the same name, so they can be cached for a year.
+# HTML is never cached for long, so edits show up straight away.
+[[headers]]
+  for = "/assets/dist/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/assets/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/assets/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

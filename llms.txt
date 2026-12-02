@@ -1,0 +1,20 @@
+# Vinayak Infra Solar
+
+> Rooftop solar installation company in Jodhpur, Rajasthan. Installs on-grid rooftop solar systems for homes and commercial buildings, including mounting structures, panel fitting, inverter and electrical work.
+
+Contact: +91 91799 54621 (phone and WhatsApp), vinyakainfrasolar@gmail.com. Based in Jodhpur, Rajasthan, India. Instagram: https://www.instagram.com/vinayak_infra_solar/
+
+## Services
+- [Rooftop Solar Installation](https://vinayakinfrasolar.netlify.app/rooftop-solar-installation): on-grid rooftop solar for homes and commercial buildings
+- [Mounting Structure and Panel Fitting](https://vinayakinfrasolar.netlify.app/mounting-structure-fitting): roof structures and panel fitting
+- [Inverter and Electrical Work](https://vinayakinfrasolar.netlify.app/inverter-electrical-work): inverter, junction boxes, protection and earthing
+- [Site Survey and Consultation](https://vinayakinfrasolar.netlify.app/site-survey-consultation): site visit and a clear plan before work starts
+
+## Company
+- [About](https://vinayakinfrasolar.netlify.app/about)
+- [Projects](https://vinayakinfrasolar.netlify.app/projects)
+- [Contact and quote request](https://vinayakinfrasolar.netlify.app/contact)
+
+## Legal
+- [Privacy](https://vinayakinfrasolar.netlify.app/privacy)
+- [Terms](https://vinayakinfrasolar.netlify.app/terms)
