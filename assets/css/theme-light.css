@@ -136,3 +136,15 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;back
 .team img.tp{display:block;width:100%;object-fit:cover}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .en-stats .v{font:600 1.7rem Fraunces,serif;color:var(--fg)}
+/* Photos stay visible: soft fade only behind the text side; headings stay dark and readable */
+html[data-theme] .slide::before{background:linear-gradient(100deg,rgba(var(--glow),.94) 0,rgba(var(--glow),.78) 30%,rgba(var(--glow),.08) 62%,rgba(var(--glow),0) 100%)}
+html[data-theme] .pban::before{background:linear-gradient(90deg,rgba(var(--glow),.93) 0,rgba(var(--glow),.74) 34%,rgba(var(--glow),.05) 70%,rgba(var(--glow),0) 100%)}
+html[data-theme] .pban h1{text-shadow:0 1px 0 rgba(255,255,255,.6)}
+@media(max-width:700px){html[data-theme] .slide::before{background:linear-gradient(180deg,rgba(var(--glow),.9) 0,rgba(var(--glow),.8) 55%,rgba(var(--glow),.45) 100%)}html[data-theme] .pban::before{background:linear-gradient(180deg,rgba(var(--glow),.55) 0,rgba(var(--glow),.92) 100%)}}
+/* Mission / vision cards: photo always visible, white heading on top */
+background-image:linear-gradient(var(--ov,transparent),var(--ov,transparent)),var(--img,none);background-size:cover;background-position:center;min-height:360px;display:flex;align-items:flex-end;cursor:default}
+.mvc .mp{display:none}
+.mvc .mt{position:relative;z-index:1;opacity:1!important;padding:44px}
+html[data-theme] .mvc .mt h2,.mvc .mt h2{color:#fff!important;text-shadow:0 2px 12px rgba(0,0,0,.45)}
+html[data-theme] .mvc .mt p,.mvc .mt p{color:rgba(255,255,255,.95)!important;text-shadow:0 1px 8px rgba(0,0,0,.4)}
+.mvc.ph{background-color:var(--ink2);background-image:linear-gradient(var(--ov,transparent),var(--ov,transparent)),var(--img,none);background-size:cover;background-position:center;min-height:360px;display:flex;align-items:flex-end;cursor:default}

@@ -8,7 +8,8 @@ export function initLazyBackgrounds() {
   if (!items.length) return;
 
   const load = (element) => {
-    element.style.setProperty('--img', 'url(' + element.dataset.bg + ')');
+    // Resolve against the page so the photo loads whether the CSS is inlined or in assets/dist/.
+    element.style.setProperty('--img', 'url("' + new URL(element.dataset.bg, document.baseURI).href + '")');
     element.removeAttribute('data-bg');
   };
 

@@ -9,7 +9,7 @@ export const config = {
 
   office: {
     // Text copied by the "Copy address" button on the contact page.
-    fullAddress: 'Vinayak Infra Solar, Jodhpur, Rajasthan',
+    fullAddress: 'Vinayak Infra Solar, Banar Rd, near Shree Ram Hospital, Prem Nagar, Jodhpur, Rajasthan 342015',
     // Used to compute "Open now / Closed now" in the office's own time zone.
     hours: {
       timeZone: 'Asia/Kolkata',
